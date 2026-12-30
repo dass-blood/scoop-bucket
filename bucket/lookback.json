@@ -1,18 +1,18 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Verified compiler bug and advisory database across Blood releases",
   "homepage": "https://dass-blood.github.io/lookback/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-windows-x86_64.zip",
-      "hash": "8fd661a59b78e2cbc865b9e63fa03e7269b9511a2aeef94df74ee68f128f10f6",
-      "extract_dir": "lookback-0.1.0-windows-x86_64"
+      "url": "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-windows-x86_64.zip",
+      "hash": "c558e40860419316770b680564bbc9172d11c2f12dde77aa7a9e20b435ac4cc0",
+      "extract_dir": "lookback-0.1.1-windows-x86_64"
     },
     "arm64": {
-      "url": "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-windows-arm64.zip",
-      "hash": "af740c3f7801edcf563dd500598a2e4681b8a5de18e99e3d2433bd16de43881d",
-      "extract_dir": "lookback-0.1.0-windows-arm64"
+      "url": "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-windows-arm64.zip",
+      "hash": "287fd6b43a902c0c49a6c4985698b8a79b190136dd7ee9b586e930a20c27739d",
+      "extract_dir": "lookback-0.1.1-windows-arm64"
     }
   },
   "bin": [
