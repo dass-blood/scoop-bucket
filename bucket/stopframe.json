@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "description": "Trap post-mortems, backtraces, and GDB pretty-printers for Blood",
+  "homepage": "https://dass-blood.github.io/stopframe/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/dass-blood/stopframe/releases/download/v0.1.0/stopframe-0.1.0-windows-x86_64.zip",
+      "hash": "288a934d0ecbd517cba3f2224b9195914bd65c23050450711dffc746364d71a3",
+      "extract_dir": "stopframe-0.1.0-windows-x86_64"
+    },
+    "arm64": {
+      "url": "https://github.com/dass-blood/stopframe/releases/download/v0.1.0/stopframe-0.1.0-windows-arm64.zip",
+      "hash": "906f7f60b79dbec3c38de4a5d3a6f6e3e6f33eb41090046589d510cf29bca699",
+      "extract_dir": "stopframe-0.1.0-windows-arm64"
+    }
+  },
+  "bin": [
+    "bin\\stopframe.cmd"
+  ],
+  "checkver": {
+    "github": "https://github.com/dass-blood/stopframe"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/dass-blood/stopframe/releases/download/v$version/stopframe-$version-windows-x86_64.zip",
+        "extract_dir": "stopframe-$version-windows-x86_64"
+      },
+      "arm64": {
+        "url": "https://github.com/dass-blood/stopframe/releases/download/v$version/stopframe-$version-windows-arm64.zip",
+        "extract_dir": "stopframe-$version-windows-arm64"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}
