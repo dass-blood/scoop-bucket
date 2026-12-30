@@ -1,18 +1,18 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "WIT bindings and WASI 0.2 Component Model toolchain for Blood",
   "homepage": "https://dass-blood.github.io/apheresis/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dass-blood/apheresis/releases/download/v0.1.1/apheresis-0.1.1-windows-x86_64.zip",
-      "hash": "a0915bbaa3876f24137a71a72a3c0038103b5dfa0572a8b0b48e564e1d0d7ee5",
-      "extract_dir": "apheresis-0.1.1-windows-x86_64"
+      "url": "https://github.com/dass-blood/apheresis/releases/download/v0.1.2/apheresis-0.1.2-windows-x86_64.zip",
+      "hash": "46ca466c7b183f2790a01be07436f1bcdb1edf085c6febabd184cf892017bbed",
+      "extract_dir": "apheresis-0.1.2-windows-x86_64"
     },
     "arm64": {
-      "url": "https://github.com/dass-blood/apheresis/releases/download/v0.1.1/apheresis-0.1.1-windows-arm64.zip",
-      "hash": "3d44d71c5be7e6506b5e28656e75e320d4fac7f42df3bb8f51e1868c8851959b",
-      "extract_dir": "apheresis-0.1.1-windows-arm64"
+      "url": "https://github.com/dass-blood/apheresis/releases/download/v0.1.2/apheresis-0.1.2-windows-arm64.zip",
+      "hash": "68d929a2642bd9b4fb098f0698500871a88224e7a1761f0830d9aedc0c8c25dc",
+      "extract_dir": "apheresis-0.1.2-windows-arm64"
     }
   },
   "bin": [
